@@ -454,8 +454,11 @@ AND    balance &gt;= $1;
           <div class="key">2026<br><span class="ac">voice AI</span></div>
           <div>
             <h3>AI Voice Receptionist</h3>
-            <p class="body">I built a Python and FastAPI receptionist for an AC service business. It collects job details, reads back the address and phone number, and takes corrections in the same call.</p>
-            <p class="inv"><b>voice pipeline</b>Twilio streams phone audio over WebSockets. Silero VAD detects pauses, Whisper transcribes the caller, and text-to-speech returns the reply.</p>
+            <p class="body">I built a voice receptionist for residential AC service businesses. It answers questions about coverage and visit fees, reads back contact details and accepts corrections during the call, and books an available service window after the caller confirms.</p>
+            <p class="inv"><b>voice pipeline</b>One Python and FastAPI backend handles streaming audio from the browser and Twilio. PostgreSQL tracks appointment availability and reservations.</p>
+          </div>
+          <div class="links-col">
+            <a class="lnk ac" href="https://youtu.be/EvOrj-1A0Hg" target="_blank" rel="noopener">Watch the demo <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9L9 3M4 3h5v5"></path></svg></a>
           </div>
         </article>
         <article class="row" id="portfolio-lens">
